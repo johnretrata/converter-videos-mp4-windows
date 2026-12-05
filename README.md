@@ -1,4 +1,4 @@
-# Conversor de Vídeos para Edição (`Converter_Para_Edicao.bat`)
+# Conversor de Vídeos para .mp4 (funciona para a maioria dos editores de video)
 
 Um script portátil para Windows feito para eliminar travamentos na timeline, incompatibilidade de codec (`.mkv`, `.webm`, `.mov` ProRes/HEVC) e **áudio dessincronizado** (causado por taxa de quadros variável — VFR — de gravações de celular, iPhone ou OBS) no **Adobe Premiere Pro, DaVinci Resolve e outros editores**.
 
